@@ -11,6 +11,8 @@ I am Henghui Sun (<span lang="zh-Hans">孙恒辉</span>), a PhD student at Beiji
 
 My recent work includes AI agents for professional engineering and zero-shot visual navigation.
 
+[Google Scholar]({{ site.author.googlescholar }}) · [{{ site.author.email }}](mailto:{{ site.author.email }})
+
 ## Selected Publications
 
 <ul>
@@ -25,3 +27,8 @@ My recent work includes AI agents for professional engineering and zero-shot vis
 </ul>
 
 [All publications]({{ '/publications/' | relative_url }})
+
+> In case I don't see you, good afternoon, good evening, and good night.
+
+> For all men tragically great are made so through a certain morbidness.
+> Be sure of this, O young ambition, all mortal greatness is but disease.
