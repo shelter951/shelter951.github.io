@@ -110,6 +110,13 @@ Twitter username (site.twitter.username), matching upstream behavior.
       "@context" : "http://schema.org",
       "@type" : "{% if site.social.type %}{{ site.social.type }}{% else %}Person{% endif %}",
       "name" : {{ site.social.name | default: site.name | append: "" | jsonify | replace: "<", '\u003c' }},
+      "alternateName" : "孙恒辉",
+      "jobTitle" : "PhD student",
+      "affiliation" : {
+        "@type" : "Organization",
+        "name" : "Beijing Zhongguancun Academy",
+        "alternateName" : "北京中关村学院"
+      },
       "url" : {{ seo_url | jsonify }},
       "sameAs" : {{ site.social.links | jsonify }}
     }
