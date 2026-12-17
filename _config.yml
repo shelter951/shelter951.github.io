@@ -1,0 +1,51 @@
+locale: en-US
+site_theme: default
+title: Henghui Sun
+title_separator: '|'
+name: Henghui Sun
+description: 'Henghui Sun (孙恒辉), PhD student at Beijing Zhongguancun Academy. Research and publications.'
+url: https://shelter951.github.io
+baseurl: ''
+repository: shelter951/shelter951.github.io
+
+author:
+  name: Henghui Sun 孙恒辉
+  bio: PhD Student
+  location: Beijing, China
+  employer: Beijing Zhongguancun Academy
+  googlescholar: 'https://scholar.google.com/citations?user=wm4DbugAAAAJ&hl=en'
+  github: shelter951
+
+social:
+  type: Person
+  name: Henghui Sun
+  links:
+    - 'https://scholar.google.com/citations?user=wm4DbugAAAAJ&hl=en'
+    - https://github.com/shelter951
+
+atom_feed:
+  hide: true
+breadcrumbs: false
+timezone: Asia/Shanghai
+markdown: kramdown
+kramdown:
+  input: GFM
+sass:
+  sass_dir: _sass
+  style: compressed
+
+include:
+  - _pages
+exclude:
+  - assets/js/_main.js
+  - assets/js/plugins
+  - assets/js/theme.js
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - vendor
+  - README.md
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-redirect-from

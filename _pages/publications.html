@@ -1,0 +1,25 @@
+---
+layout: archive
+title: Publications
+permalink: /publications/
+author_profile: true
+---
+
+<p>My full publication list is available on <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>.</p>
+
+{% assign publications = site.data.publications %}
+{% for publication in publications %}
+  {% assign previous = forloop.index0 | minus: 1 %}
+  {% if forloop.first or publication.year != publications[previous].year %}
+    <h2>{{ publication.year }}</h2><hr />
+  {% endif %}
+  <div class="list__item">
+    <article class="archive__item">
+      <h3 class="archive__item-title"><a href="{{ publication.url | escape }}">{{ publication.title | escape }}</a></h3>
+      <p class="archive__item-excerpt">
+        {{ publication.authors | escape | replace: 'Henghui Sun', '<strong>Henghui Sun</strong>' }}<br />
+        <em>{{ publication.venue | escape }}</em>{% if publication.project %} · <a href="{{ publication.project | escape }}">Project page</a>{% endif %}
+      </p>
+    </article>
+  </div>
+{% endfor %}

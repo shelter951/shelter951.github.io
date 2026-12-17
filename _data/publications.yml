@@ -1,0 +1,24 @@
+- title: 'Communication-Efficient Zero-Shot UAV Navigation in Low-Altitude Networks via Spatio-Temporal Edge Caching'
+  authors: 'Henghui Sun, Lei Liu, Hongjun Dai, Jia Hu, Shakila Basheer, Kapal Dev'
+  venue: IEEE Transactions on Vehicular Technology
+  year: 2026
+  url: https://doi.org/10.1109/TVT.2026.3745417
+
+- title: 'Micius-Flash: Lightweight Agentic Intelligence for Engineering'
+  authors: 'Hongcheng Gao, Weiheng Li, Yipeng Wei, …, Henghui Sun, et al.'
+  venue: arXiv preprint
+  year: 2026
+  url: https://arxiv.org/abs/2611.10015
+
+- title: 'EngiWorld: What Can Frontier Agents Deliver in Professional Engineering Environments?'
+  authors: 'Hongcheng Gao, Hailong Qu, Yu Lei, Henghui Sun, et al.'
+  venue: arXiv preprint
+  year: 2026
+  url: https://arxiv.org/abs/2609.37686
+  project: https://engiworld.github.io/
+
+- title: 'DebateNav: Structured Multi-VLM Expert Debate for Robust Zero-Shot Object Navigation'
+  authors: 'Henghui Sun, Weixing Tan, Lei Liu, Zhongmin Yan, Xudong Lu, Hongjun Dai'
+  venue: IEEE International Conference on High Performance Computing and Communications (HPCC)
+  year: 2025
+  url: https://doi.org/10.1109/HPCC67675.2025.00068
